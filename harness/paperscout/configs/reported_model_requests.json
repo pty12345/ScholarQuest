@@ -1,0 +1,25 @@
+{
+  "scope": "ScholarBench-100 model-level comparison",
+  "provenance": "Reported request fields reconstructed from local run manifests and Planner request traces; this file is a public configuration summary, not an original run manifest.",
+  "dataset": {
+    "path": "datasets/scholarquest_100.jsonl",
+    "query_count": 100,
+    "dataset_fingerprint": "eb451349e07b8ac9de8152c7d121abe0d9c799d9829c421157c83e9f3336dc32"
+  },
+  "shared": {
+    "max_rounds": 15,
+    "max_tool_calls_per_round": 5,
+    "query_timeout_seconds": 900,
+    "publication_upper_month_inclusive": "2026-04",
+    "selector_service_alias": "selector"
+  },
+  "models": [
+    {"configuration": "PaperScout-4B", "api_model": "Qwen3-4b-instruct", "prompt_format": "generic_legacy", "tool_parser": "native", "temperature": 0.1, "thinking_request": "omitted", "planner_timeout_seconds": 60},
+    {"configuration": "Qwen3.8-Max", "api_model": "qwen3.8-max", "prompt_format": "generic_legacy", "tool_parser": "native", "temperature": 0.1, "thinking_request": "off", "planner_timeout_seconds": 60},
+    {"configuration": "GLM-5.3", "api_model": "glm-5.3", "prompt_format": "generic_native_v1", "tool_parser": "native_or_text_v1", "temperature": 0.1, "thinking_request": "omitted", "planner_timeout_seconds": 60},
+    {"configuration": "DeepSeek-v4-Pro", "api_model": "deepseek-v4-pro", "prompt_format": "generic_legacy", "tool_parser": "native", "temperature": 0.1, "thinking_request": "on", "planner_timeout_seconds": 60},
+    {"configuration": "Kimi-K2.5", "api_model": "kimi-k2.5", "prompt_format": "generic_native_v1", "tool_parser": "native", "temperature": 0.6, "thinking_request": "off", "planner_timeout_seconds": 60},
+    {"configuration": "Gemini 3.1 Pro", "api_model": "gemini-3.1-pro-preview", "prompt_format": "generic_legacy", "tool_parser": "native", "temperature": 0.1, "thinking_request": "omitted", "planner_timeout_seconds": 120},
+    {"configuration": "GPT-5.6-Sol", "api_model": "gpt-5.6-sol", "prompt_format": "gpt_keyword_v1", "prompt_sha256": "a1616442a0abf4fab31f30669e69d82f395fcc2d471035471342364b41cad462", "tool_parser": "native", "temperature": 0.1, "thinking_request": "omitted", "planner_timeout_seconds": 120}
+  ]
+}

@@ -139,6 +139,8 @@ Metadata for the 13,097 exact-string-deduplicated query records produced before 
 │   ├── ScholarQuest.jsonl
 │   ├── ScholarQuest-100.jsonl
 │   └── query_metadata.jsonl
+├── docs/
+│   └── reproducibility.md
 ├── BenchmarkConstruction/
 │   ├── SeedGeneration/
 │   ├── QueryGeneration/
@@ -165,4 +167,4 @@ The standardized multi-turn harness exposes two atomic tools over ScholarBase:
 
 At each round, the model selects tool calls and arguments from the research query and current paper-pool state. The harness performs relevance scoring, updates the paper pool, produces the final ranking, and logs per-round actions and paper-pool changes for consistent evaluation of retrieval quality and search efficiency.
 
-The runnable model-level code, setup instructions, and an offline test command are in [`harness/paperscout/`](harness/paperscout/README.md). Reproducing the reported scores additionally requires the evaluated Planner and Selector services and the matching literature-index snapshot.
+The runnable model-level code, setup instructions, and an offline test command are in [`harness/paperscout/`](harness/paperscout/README.md). The [code and reproduction guide](docs/reproducibility.md) indexes component paths, reported model request settings, prompts, and artifact availability. Reproducing the reported scores additionally requires the evaluated Planner and Selector services and the matching literature-index snapshot.

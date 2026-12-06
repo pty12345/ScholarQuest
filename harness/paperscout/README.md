@@ -2,6 +2,8 @@
 
 This directory contains the multi-turn ScholarQuest runner used for model-level paper-search evaluation. It sends `Search(query)` and `Expand(paper_id)` calls to ScholarBase, scores retrieved papers with a Selector service, maintains a paper pool, and writes per-query results and interaction traces. The 100-query input here is a field-compatible copy of [`../../datasets/ScholarQuest-100.jsonl`](../../datasets/ScholarQuest-100.jsonl); its query text and ordered Gold IDs are identical.
 
+The [repository reproduction guide](../../docs/reproducibility.md) lists the reported model request settings, code paths, and available artifact identifiers.
+
 ## Run the 100-query evaluation
 
 From this directory:
