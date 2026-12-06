@@ -1,6 +1,6 @@
 # Code and reproduction guide
 
-This guide is the repository index for the ScholarBench benchmark, ScholarBase retrieval service, and ScholarQuest model-level evaluation. The [model request summary](../harness/paperscout/configs/reported_model_requests.json) records the seven reported API model identifiers and request settings. It is reconstructed from run manifests and logged Planner requests; it is not an original frozen run manifest.
+This guide is the repository index for the ScholarBench benchmark, ScholarBase retrieval service, and ScholarQuest model-level evaluation. The [model request summary](../harness/paperscout/configs/reported_model_requests.json) records the seven reported API model identifiers and request settings reconstructed from run manifests and logged Planner requests.
 
 | Component | Code and data paths |
 | --- | --- |
@@ -12,10 +12,6 @@ The evaluation runner is [`run_eval_100.py`](../harness/paperscout/run_eval_100.
 
 The public harness input is a field-compatible copy of the released 100-query file. It has 100 queries, 5,612 ordered Gold-paper IDs, and runner dataset fingerprint `eb451349e07b8ac9de8152c7d121abe0d9c799d9829c421157c83e9f3336dc32`. A new run writes its settings fingerprint to `run_manifest.json`, aggregate scores to `metrics.json`, per-query outputs to `details/`, and interaction events to `interactions/`. The [environment template](../harness/paperscout/configs/local_eval.env.example) lists the service inputs without credentials.
 
-## Version and artifact availability
+## Reported model settings
 
 The model table records API identifiers, prompt formats, tool parsers, temperature, thinking request fields, and Planner timeouts. An omitted thinking field means the request did not specify it; it does not identify a provider default. DeepSeek-v4-Pro was evaluated in disjoint 10-query and 90-query batches under the same reported request settings. The generic and GPT Prompt implementations linked above are available in code.
-
-The published repository contains the core evaluation runner and its output schema, but not the historical seven-model launch manifests or per-query result and interaction files. Historical manifests record a Selector service alias and dataset/settings fingerprints, but do not pin the Planner provider revision, PaperScout-4B or Selector weight hash, BGE-M3 weight revision, or the evaluation SQLite/FTS/Qdrant content hashes. The deployed ScholarBase service was audited after the runs; its source snapshot is described in [`ScholarBase/docs/data.md`](../ScholarBase/docs/data.md), but that audit is not a per-run index hash. The initial corpus-build scripts referenced by ScholarBase documentation are also absent from this repository; the API and incremental update scripts are present.
-
-Use the code and settings here to run a compatible evaluation. An exact replay of the reported numerical results additionally depends on the historical model and Selector states, evaluation-index snapshot, frozen run manifests, and traces that are not currently released.

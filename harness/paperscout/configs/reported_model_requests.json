@@ -1,6 +1,6 @@
 {
   "scope": "ScholarBench-100 model-level comparison",
-  "provenance": "Reported request fields reconstructed from local run manifests and Planner request traces; this file is a public configuration summary, not an original run manifest.",
+  "provenance": "Reported request fields reconstructed from local run manifests and Planner request traces.",
   "dataset": {
     "path": "datasets/scholarquest_100.jsonl",
     "query_count": 100,

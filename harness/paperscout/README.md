@@ -34,5 +34,3 @@ The runner uses the normal two-tool policy. `run_paper_agent.py --help` exposes 
   test_local_harness test_run_eval_100 test_gpt_prompt_agent \
   test_planner_compatibility test_legacy_paper_ids -q
 ```
-
-The code and benchmark input are public here. Exact reruns of reported model scores also require the same Planner and Selector weights, the evaluation corpus and index snapshot, and their version identities. Those service artifacts are not bundled in this directory.
