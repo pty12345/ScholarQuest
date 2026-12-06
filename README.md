@@ -149,7 +149,9 @@ Metadata for the 13,097 exact-string-deduplicated query records produced before 
 │   ├── configs/
 │   ├── scripts/
 │   └── src/paperbench/
-└── ScholarBase/
+├── ScholarBase/
+└── harness/
+    └── paperscout/          # model-level multi-turn evaluation runner
 ```
 
 The shared literature environment and retrieval-backend implementation described in the paper are provided under `ScholarBase/`.
@@ -162,3 +164,5 @@ The standardized multi-turn harness exposes two atomic tools over ScholarBase:
 - `Expand`: retrieves the references and citing papers of a specified paper in the current pool.
 
 At each round, the model selects tool calls and arguments from the research query and current paper-pool state. The harness performs relevance scoring, updates the paper pool, produces the final ranking, and logs per-round actions and paper-pool changes for consistent evaluation of retrieval quality and search efficiency.
+
+The runnable model-level code, setup instructions, and an offline test command are in [`harness/paperscout/`](harness/paperscout/README.md). Reproducing the reported scores additionally requires the evaluated Planner and Selector services and the matching literature-index snapshot.

@@ -1,0 +1,12 @@
+.venv/
+.runtime/
+.env
+configs/*.env
+results/
+reports/
+output/
+__pycache__/
+*.pyc
+.DS_Store
+datasets/*.manifest.json
+datasets/*.selection.json

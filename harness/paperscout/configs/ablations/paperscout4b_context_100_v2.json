@@ -1,0 +1,12 @@
+{
+  "protocol": "context_display_v1",
+  "model_profile": "paperscout_4b",
+  "dataset": "datasets/scholarquest_100.jsonl",
+  "runs": [
+    {"name": "A0", "context_mode": "baseline"},
+    {"name": "A1", "context_mode": "hide_score"},
+    {"name": "A2", "context_mode": "shuffle_order", "seed": 20261013},
+    {"name": "A3", "context_mode": "hide_score_shuffle_order", "seed": 20261013},
+    {"name": "A4", "context_mode": "title_only_shuffle_order", "seed": 20261013}
+  ]
+}
